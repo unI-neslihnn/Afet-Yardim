@@ -1,0 +1,79 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+  margin: 0;
+  padding: 20px;
+  background-color: #f1f8f4;
+  color: #2e3d34;
+}
+
+header {
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+header h1 {
+  color: #2f6f4f;
+}
+
+h2 {
+  color: #3a7d5d;
+  margin-top: 30px;
+}
+
+/* Kategori Butonları */
+button {
+  padding: 8px 14px;
+  margin: 5px 8px 5px 0;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  background-color: #6fbf93;
+  color: white;
+  transition: 0.3s ease;
+  font-size: 14px;
+}
+
+button:hover {
+  background-color: #4ea476;
+}
+
+/* Kart Tasarımı */
+.card {
+  background-color: white;
+  padding: 16px;
+  margin-bottom: 14px;
+  border-radius: 10px;
+  border-left: 5px solid #6fbf93;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.05);
+}
+
+.card-header {
+  font-weight: 600;
+  font-size: 16px;
+  margin-bottom: 8px;
+  color: #2f6f4f;
+}
+
+.small-text {
+  font-size: 13px;
+  color: #6c7a73;
+}
+
+/* Offline Banner */
+.offline {
+  background-color: #4ea476;
+  color: white;
+  padding: 10px;
+  text-align: center;
+  border-radius: 6px;
+  margin-bottom: 20px;
+}
+
+.hidden {
+  display: none;
+}
+
+/* Bölüm Ayrımı */
+section {
+  margin-bottom: 35px;
+}
